@@ -16,7 +16,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [windows-latest, macos-latest, macos-14]
+        os: [windows-latest, macos-latest, macos-15]
 
     runs-on: ${{ matrix.os }}
     timeout-minutes: 120
@@ -39,7 +39,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [windows-latest, macos-latest, macos-14]
+        os: [windows-latest, macos-latest, macos-15]
 
     runs-on: ${{ matrix.os }}
     timeout-minutes: 120
